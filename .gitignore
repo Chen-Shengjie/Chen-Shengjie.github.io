@@ -10,6 +10,51 @@ _site
 .venv
 assets/libs/
 assets/rendercv/rendercv_output/*.typ
-Gemfile.lock
 node_modules/
 vendor
+
+# Private site overrides and local build logs
+/_config.local.yml
+/_config.private.yml
+/.bundle-config
+*.log
+
+# Temporary editor files
+~$*
+*.swp
+*.swo
+desktop.ini
+
+# Local Python environments and caches
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local credentials and private keys
+.env
+.env.*
+!.env.example
+!.env.sample
+.envrc
+.netrc
+_netrc
+.npmrc
+.pypirc
+.aws/
+.ssh/
+*.pem
+*.key
+*.p12
+*.pfx
+*.ppk
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+credentials.json
+client_secret*.json
